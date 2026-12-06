@@ -67903,5 +67903,125 @@
       "_rating": 4.0,
       "_num_ratings": 57
     }
+  },
+  "2026-12-05": {
+    "accessibility-plus": {
+      "wordpress accessibility": 13,
+      "accessibility checker": 5,
+      "accessibility tool": 4,
+      "wcag plugin": 6,
+      "wcag compliance": 11,
+      "wcag 2.2": null,
+      "skip links": null,
+      "focus indicator": 3,
+      "accessibility toolbar": 6,
+      "a11y": 9,
+      "wp accessibility": 13,
+      "ARIA plugin": 17,
+      "accessible wordpress": null,
+      "_installs": 1000,
+      "_rating": 4.8,
+      "_num_ratings": 5
+    },
+    "accessibility-checker": {
+      "accessibility plugin": 4,
+      "wordpress accessibility": 5,
+      "web accessibility": 5,
+      "accessibility tool": 6,
+      "wcag plugin": 3,
+      "wcag compliance": 3,
+      "wcag 2.2": 2,
+      "skip links": 26,
+      "focus indicator": null,
+      "accessibility toolbar": 4,
+      "a11y": null,
+      "wp accessibility": 5,
+      "ARIA plugin": null,
+      "accessible wordpress": 75,
+      "_installs": 10000,
+      "_rating": 4.9,
+      "_num_ratings": 80
+    },
+    "wp-accessibility": {
+      "accessibility plugin": 2,
+      "web accessibility": null,
+      "accessibility checker": 3,
+      "accessibility tool": 2,
+      "wcag plugin": 16,
+      "wcag compliance": null,
+      "wcag 2.2": null,
+      "screen reader plugin": null,
+      "keyboard navigation plugin": null,
+      "skip links": 10,
+      "accessibility toolbar": 2,
+      "a11y": 2,
+      "wp accessibility": 1,
+      "ARIA plugin": null,
+      "_installs": 60000,
+      "_rating": 4.8,
+      "_num_ratings": 68
+    },
+    "alt-text-generator": {
+      "alt text generator": 13,
+      "alt text": 39,
+      "image alt text": 53,
+      "AI alt text": 37,
+      "generate alt text": 24,
+      "missing alt text": 34,
+      "_installs": 20,
+      "_rating": 3.0,
+      "_num_ratings": 2
+    },
+    "ai-alt-text-generator": {
+      "alt text generator": 1,
+      "alt text": 4,
+      "image alt text": 7,
+      "AI alt text": 4,
+      "wordpress alt text": 4,
+      "missing alt text": 5,
+      "_installs": 3000,
+      "_rating": 4.9,
+      "_num_ratings": 7
+    },
+    "ai-image-alt-text-generator-for-wp": {
+      "alt text": null,
+      "image alt text": null,
+      "wordpress alt text": null,
+      "missing alt text": null,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "alt-text-generator-gpt-vision": {
+      "alt text generator": 3,
+      "image alt text": 13,
+      "AI alt text": 18,
+      "wordpress alt text": 9,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibility-widget": {
+      "EN 301 549": 59,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibe": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibility-onetap": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "userway-accessibility-widget": {
+      "WCAG 2.1": 7,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    }
   }
 }
