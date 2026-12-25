@@ -73282,5 +73282,85 @@
       "_rating": 4.0,
       "_num_ratings": 57
     }
+  },
+  "2026-12-25": {
+    "accessibility-plus": {
+      "wordpress accessibility": 11,
+      "accessibility checker": 5,
+      "accessibility tool": 5,
+      "wcag plugin": 6,
+      "wcag compliance": 11,
+      "wcag 2.2": null,
+      "ada compliance": 9,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibility-checker": {
+      "accessibility plugin": 4,
+      "wordpress accessibility": 5,
+      "web accessibility": 5,
+      "accessibility checker": 1,
+      "accessibility tool": 6,
+      "wcag compliance": 4,
+      "wcag 2.2": 2,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "wp-accessibility": {
+      "accessibility plugin": 2,
+      "wordpress accessibility": 3,
+      "web accessibility": null,
+      "accessibility checker": 4,
+      "accessibility tool": 3,
+      "wcag plugin": 21,
+      "wcag compliance": null,
+      "wcag 2.2": null,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "alt-text-generator": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "ai-alt-text-generator": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "ai-image-alt-text-generator-for-wp": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "alt-text-generator-gpt-vision": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibility-widget": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibe": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "accessibility-onetap": {
+      "accessibe alternative": null,
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    },
+    "userway-accessibility-widget": {
+      "_installs": null,
+      "_rating": null,
+      "_num_ratings": null
+    }
   }
 }
